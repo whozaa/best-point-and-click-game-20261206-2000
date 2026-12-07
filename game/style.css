@@ -1,0 +1,121 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #0b0e1a;
+  color: #e8e2d0;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+#wrap { max-width: 1060px; margin: 0 auto; padding: 18px 14px 30px; }
+#gameTitle {
+  margin: 0;
+  font-size: 34px;
+  letter-spacing: 2px;
+  color: #ffd97a;
+  text-align: center;
+}
+#gameSub { margin: 4px 0 14px; text-align: center; color: #b9b29a; font-style: italic; }
+#stage { position: relative; width: 1024px; max-width: 100%; margin: 0 auto; }
+#game {
+  display: block;
+  width: 1024px;
+  max-width: 100%;
+  height: auto;
+  background: #1a2233;
+  border: 3px solid #4a3f2a;
+  border-radius: 6px;
+  cursor: default;
+}
+#dialogue {
+  position: absolute;
+  left: 50%;
+  bottom: 18px;
+  transform: translateX(-50%);
+  width: 860px;
+  max-width: 92%;
+  background: rgba(12, 14, 26, 0.94);
+  border: 2px solid #ffd97a;
+  border-radius: 8px;
+  padding: 14px 18px 10px;
+  cursor: pointer;
+}
+#speaker { color: #ffd97a; font-weight: bold; letter-spacing: 1px; margin-bottom: 6px; }
+#dialogueText { font-size: 19px; line-height: 1.45; }
+#dialogueHint { text-align: right; color: #8f8871; font-size: 12px; margin-top: 6px; font-style: italic; }
+#toast {
+  position: absolute;
+  left: 50%;
+  top: 14px;
+  transform: translateX(-50%);
+  background: rgba(12, 14, 26, 0.92);
+  border: 1px solid #8f8871;
+  border-radius: 6px;
+  padding: 8px 16px;
+  font-size: 17px;
+  color: #ffe9b0;
+  max-width: 90%;
+  text-align: center;
+}
+#titleScreen, #endScreen {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(6, 8, 18, 0.82);
+  border-radius: 6px;
+}
+.titleInner { text-align: center; max-width: 640px; padding: 20px; }
+.titleBig {
+  font-size: 52px;
+  letter-spacing: 3px;
+  color: #ffd97a;
+  text-shadow: 0 0 26px rgba(255, 190, 60, 0.55);
+  margin-bottom: 14px;
+}
+.titleStory { font-size: 20px; line-height: 1.6; color: #e8e2d0; margin-bottom: 22px; }
+#playBtn, #againBtn {
+  font-family: Georgia, serif;
+  font-size: 21px;
+  letter-spacing: 1px;
+  color: #1a1405;
+  background: #ffd97a;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 34px;
+  cursor: pointer;
+}
+#playBtn:hover, #againBtn:hover { background: #ffe6a3; }
+.titleControls { margin-top: 18px; font-size: 14px; line-height: 1.5; color: #b9b29a; }
+#inventoryBar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 10px;
+  padding: 10px 14px;
+  background: #141828;
+  border: 2px solid #4a3f2a;
+  border-radius: 6px;
+  min-height: 62px;
+}
+#invLabel { color: #ffd97a; letter-spacing: 1px; font-weight: bold; white-space: nowrap; }
+#invSlots { display: flex; gap: 10px; flex: 1; }
+.invSlot {
+  width: 108px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background: #0b0e1a;
+  border: 2px solid #3a3f55;
+  border-radius: 6px;
+  color: #e8e2d0;
+  font-size: 15px;
+  cursor: pointer;
+  user-select: none;
+}
+.invSlot.selected { border-color: #ffd97a; background: #2a2410; box-shadow: 0 0 10px rgba(255, 217, 122, 0.5); }
+.invEmpty { color: #7d7663; font-style: italic; align-self: center; }
+#shipState { color: #9fb4d8; font-style: italic; white-space: nowrap; }
+#foot { text-align: center; color: #7d7663; font-size: 13px; margin-top: 10px; }
+.hidden { display: none !important; }

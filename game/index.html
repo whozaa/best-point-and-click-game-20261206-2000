@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Last Light — a point and click game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wrap">
+  <h1 id="gameTitle">The Last Light</h1>
+  <p id="gameSub">A lighthouse keeper's tale — relight the lamp before the ship reaches the rocks.</p>
+  <div id="stage">
+    <canvas id="game" width="1024" height="640"></canvas>
+    <div id="dialogue" class="hidden">
+      <div id="speaker"></div>
+      <div id="dialogueText"></div>
+      <div id="dialogueHint">click to continue</div>
+    </div>
+    <div id="toast" class="hidden"></div>
+    <div id="titleScreen">
+      <div class="titleInner">
+        <div class="titleBig">The Last Light</div>
+        <div class="titleStory">Storm night. The great lamp is dark.<br>A ship is coming for the rocks.<br>Relight the lamp — before it is too late.</div>
+        <button id="playBtn" type="button">Begin the night</button>
+        <div class="titleControls">Mouse: click to walk, look, take and use. Click an inventory item, then a hotspot, to use it.<br>Keyboard: Esc closes dialogue &middot; R restarts the night.</div>
+      </div>
+    </div>
+    <div id="endScreen" class="hidden">
+      <div class="titleInner">
+        <div id="endTitle" class="titleBig"></div>
+        <div id="endStory" class="titleStory"></div>
+        <button id="againBtn" type="button">Play again</button>
+      </div>
+    </div>
+  </div>
+  <div id="inventoryBar">
+    <span id="invLabel">Inventory</span>
+    <div id="invSlots"></div>
+    <span id="shipState"></span>
+  </div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
